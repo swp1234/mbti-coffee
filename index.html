@@ -1,22 +1,29 @@
-<!DOCTYPE html>
-<html lang="ko"><head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="max-image-preview:large">
-  <link rel="preconnect" href="https://www.googletagmanager.com"><link rel="dns-prefetch" href="https://www.google-analytics.com">
-  <title data-i18n="meta.title">Coffee Code Reflection | DopaBrain</title><meta name="description" content="Choose responses to eight café scenarios and see an authored four-letter coffee-code mapping. Not an official MBTI assessment."><meta name="dateModified" content="2026-09-05">
-  <link rel="canonical" href="https://dopabrain.com/mbti-coffee/"><meta name="theme-color" content="#6F4E37"><link rel="manifest" href="manifest.json?v=20260905-1"><link rel="icon" href="icon-192.svg" type="image/svg+xml">
-  <script>(()=>{const a=new Set(['ko','en','zh','hi','ru','ja','es','pt','id','tr','de','fr']),p=new URLSearchParams(location.search),l=p.get('lang'),q=a.has(l)?'?lang='+l:'';if(location.search!==q||location.hash)history.replaceState(null,'',location.pathname+q)})();</script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-J8GSWM40TV');</script>
-  <meta property="og:title" content="Coffee Code Reflection - DopaBrain"><meta property="og:description" content="An eight-scenario coffee-code game, not an official MBTI assessment."><meta property="og:type" content="website"><meta property="og:url" content="https://dopabrain.com/mbti-coffee/"><meta property="og:image" content="https://dopabrain.com/mbti-coffee/icon-512.svg">
-  <meta name="twitter:card" content="summary"><meta name="twitter:title" content="Coffee Code Reflection - DopaBrain"><meta name="twitter:description" content="An authored coffee-code game with a visible scoring rule.">
-  <link rel="alternate" hreflang="ko" href="https://dopabrain.com/mbti-coffee/?lang=ko"><link rel="alternate" hreflang="en" href="https://dopabrain.com/mbti-coffee/"><link rel="alternate" hreflang="zh" href="https://dopabrain.com/mbti-coffee/?lang=zh"><link rel="alternate" hreflang="hi" href="https://dopabrain.com/mbti-coffee/?lang=hi"><link rel="alternate" hreflang="ru" href="https://dopabrain.com/mbti-coffee/?lang=ru"><link rel="alternate" hreflang="ja" href="https://dopabrain.com/mbti-coffee/?lang=ja"><link rel="alternate" hreflang="es" href="https://dopabrain.com/mbti-coffee/?lang=es"><link rel="alternate" hreflang="pt" href="https://dopabrain.com/mbti-coffee/?lang=pt"><link rel="alternate" hreflang="id" href="https://dopabrain.com/mbti-coffee/?lang=id"><link rel="alternate" hreflang="tr" href="https://dopabrain.com/mbti-coffee/?lang=tr"><link rel="alternate" hreflang="de" href="https://dopabrain.com/mbti-coffee/?lang=de"><link rel="alternate" hreflang="fr" href="https://dopabrain.com/mbti-coffee/?lang=fr"><link rel="alternate" hreflang="x-default" href="https://dopabrain.com/mbti-coffee/">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Coffee Code Reflection","url":"https://dopabrain.com/mbti-coffee/","description":"An authored eight-scenario coffee-code game, not an official MBTI assessment.","applicationCategory":"EntertainmentApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0"},"publisher":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com/"}}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://dopabrain.com/"},{"@type":"ListItem","position":2,"name":"Tests","item":"https://dopabrain.com/portal/"},{"@type":"ListItem","position":3,"name":"Coffee Code Reflection","item":"https://dopabrain.com/mbti-coffee/"}]}</script>
-  <link rel="stylesheet" href="css/style.css?v=20260905-1">
-</head><body data-coffee-trust-contract="2026-09-05" data-ad-serving="suspended-invalid-traffic-2026-09-03">
-  <a href="#main-content" class="skip-link" data-i18n="a11y.skipToContent">Skip to content</a><div id="app-loader" class="app-loader"><div class="loader-spinner"></div><p data-i18n="loader.loading">Loading...</p></div>
-  <main id="main-content"><div class="container"><div class="lang-selector-wrap"><select id="lang-select" class="lang-select" aria-label="Language"><option value="ko">KO</option><option value="en">EN</option><option value="zh">ZH</option><option value="hi">HI</option><option value="ru">RU</option><option value="ja">JA</option><option value="es">ES</option><option value="pt">PT</option><option value="id">ID</option><option value="tr">TR</option><option value="de">DE</option><option value="fr">FR</option></select></div>
-    <section id="start-screen" class="screen active"><div class="hero"><div class="coffee-cup-hero" aria-hidden="true">☕</div><h1 data-i18n="app.title">Coffee Code Reflection</h1><p class="subtitle" data-i18n="app.subtitle">Choose what sounds fun in eight café scenarios.</p></div><div class="card start-card"><div class="trust-panel"><p data-i18n="app.method">Method: two questions per letter pair. Options score 2, 1, 2, 1 points toward the shown side; ties use E, S, T, then J.</p><p data-i18n="app.mapping">The resulting four-letter code is linked to one of 16 coffees by a fixed authored lookup table.</p><p data-i18n="app.boundary">This entertainment page is not the official MBTI assessment and cannot determine personality or coffee preference.</p><a href="https://www.myersbriggs.org/my-mbti-personality-type/myers-briggs-overview/" target="_blank" rel="noopener noreferrer" data-i18n="app.source">Official framework overview and assessment distinction</a></div><button id="start-btn" class="btn btn-primary" data-i18n="app.startBtn">Start the coffee game</button></div></section>
-    <section id="question-screen" class="screen"><div class="progress-container"><div id="progress-bar" class="progress-bar"></div><div id="progress-text" class="progress-text">1 / 8</div></div><div class="card question-card"><div id="question-title" class="question-text"></div><div id="options" class="options"></div></div></section>
-    <section id="result-screen" class="screen"><div class="result-container"><p class="result-kicker" data-i18n="result.kicker">Your café-game mapping</p><div id="result-code" class="result-mbti"></div><div id="result-coffee" class="result-coffee-name"></div><p id="result-description" class="result-description"></p><p class="result-boundary" data-i18n="result.boundary">This code and coffee are entertainment labels, not a personality or preference result.</p><div class="related-tests"><h3 data-i18n="result.nextTitle">Choose one next step</h3><div class="related-grid"><a id="next-mbti-guide" class="related-card" href="/portal/mbti/?lang=en"><span class="related-emoji">📖</span><span data-i18n="result.guideAction">Browse MBTI culture guides</span></a><a id="next-mbti-love" class="related-card" href="/mbti-love/?lang=en"><span class="related-emoji">💬</span><span data-i18n="result.loveAction">Try the relationship conversation deck</span></a></div></div><div class="share-section"><h3 data-i18n="share.title">Share the coffee game</h3><button id="share-reflection" class="share-btn" data-i18n="share.button">Share neutral link</button><p id="share-status" class="share-status" aria-live="polite"></p></div><button id="retry-btn" class="btn btn-secondary" data-i18n="result.retry">Play again</button></div></section>
-  </div></main><script src="js/i18n.js?v=20260905-1"></script><script src="js/app.js?v=20260905-1"></script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js?v=20260905-1').catch(()=>{});</script>
-</body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <meta http-equiv="refresh" content="2; url=https://dopabrain.com/portal/mbti/">
+  <link rel="canonical" href="https://dopabrain.com/portal/mbti/">
+  <title>Redirecting to MBTI types</title>
+  <style>body{margin:0;background:#fbfaf5;color:#242039;font:16px/1.6 system-ui,sans-serif}main{max-width:36rem;margin:12vh auto;padding:1.5rem}a{display:inline-flex;min-height:44px;align-items:center;color:#6242ad;font-weight:700}</style>
+</head>
+<body data-product-status="retired-2026-12-23">
+  <main>
+    <h1>This page has moved</h1>
+    <a href="https://dopabrain.com/portal/mbti/">Open MBTI types</a>
+  </main>
+  <script>
+    (() => {
+      const lang = new URLSearchParams(location.search).get('lang');
+      const known = /^(ko|en|zh|hi|ru|ja|es|pt|id|tr|de|fr)$/.test(lang || '');
+      const target = 'https://dopabrain.com/portal/mbti/' + (known ? '?lang=' + lang : '');
+      const go = () => location.replace(target);
+      if (!('serviceWorker' in navigator)) return go();
+      navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(() => null).finally(() => setTimeout(go, 50));
+      setTimeout(go, 1200);
+    })();
+  </script>
+</body>
+</html>
